@@ -1,0 +1,237 @@
+{
+"ETTh1.HUFL": {
+"drift": false,
+"shift": 0.08987731587546721,
+"dataset": "ETTh1"
+},
+"ETTh1.LUFL": {
+"drift": false,
+"shift": -0.23701079613388307,
+"dataset": "ETTh1"
+},
+"ETTh1.MUFL": {
+"drift": false,
+"shift": 0.11971159056934913,
+"dataset": "ETTh1"
+},
+"ETTh1.OT": {
+"drift": true,
+"shift": -0.5712910339901275,
+"dataset": "ETTh1"
+},
+"ETTh2.HUFL": {
+"drift": false,
+"shift": -0.05692265517908185,
+"dataset": "ETTh2"
+},
+"ETTh2.LUFL": {
+"drift": false,
+"shift": 0.2894957686122625,
+"dataset": "ETTh2"
+},
+"ETTh2.MUFL": {
+"drift": false,
+"shift": -0.11959872677452675,
+"dataset": "ETTh2"
+},
+"ETTh2.OT": {
+"drift": true,
+"shift": -0.22804338063522633,
+"dataset": "ETTh2"
+},
+"ETTm1.HUFL": {
+"drift": false,
+"shift": 0.22513441838682127,
+"dataset": "ETTm1"
+},
+"ETTm1.MUFL": {
+"drift": false,
+"shift": 0.1560474090422543,
+"dataset": "ETTm1"
+},
+"ETTm1.OT": {
+"drift": true,
+"shift": 0.8777272279040937,
+"dataset": "ETTm1"
+},
+"ETTm2.HUFL": {
+"drift": true,
+"shift": 2.299483155120991,
+"dataset": "ETTm2"
+},
+"ETTm2.MUFL": {
+"drift": true,
+"shift": 1.8084028056662294,
+"dataset": "ETTm2"
+},
+"ETTm2.OT": {
+"drift": true,
+"shift": 2.197526523850195,
+"dataset": "ETTm2"
+},
+"elec.c10": {
+"drift": false,
+"shift": 0.0,
+"dataset": "electricity"
+},
+"elec.c110": {
+"drift": false,
+"shift": 0.022825250072322018,
+"dataset": "electricity"
+},
+"elec.c160": {
+"drift": true,
+"shift": 0.5642219936869068,
+"dataset": "electricity"
+},
+"elec.c210": {
+"drift": false,
+"shift": 0.08952758196858555,
+"dataset": "electricity"
+},
+"elec.c260": {
+"drift": false,
+"shift": 0.41168884784748944,
+"dataset": "electricity"
+},
+"elec.c310": {
+"drift": false,
+"shift": -0.01175442439851413,
+"dataset": "electricity"
+},
+"elec.c60": {
+"drift": false,
+"shift": -0.23567694657152072,
+"dataset": "electricity"
+},
+"exch.c0": {
+"drift": false,
+"shift": 0.14543434248942302,
+"dataset": "exchange_rate"
+},
+"exch.c1": {
+"drift": true,
+"shift": -6.1731439585259,
+"dataset": "exchange_rate"
+},
+"exch.c2": {
+"drift": true,
+"shift": -0.5816738202120179,
+"dataset": "exchange_rate"
+},
+"exch.c3": {
+"drift": true,
+"shift": -0.9755784594745462,
+"dataset": "exchange_rate"
+},
+"exch.c4": {
+"drift": true,
+"shift": -3.868499483046585,
+"dataset": "exchange_rate"
+},
+"exch.c5": {
+"drift": true,
+"shift": -0.9019948726738616,
+"dataset": "exchange_rate"
+},
+"exch.c6": {
+"drift": true,
+"shift": 0.5676656523176625,
+"dataset": "exchange_rate"
+},
+"exch.c7": {
+"drift": true,
+"shift": -1.3502191034401854,
+"dataset": "exchange_rate"
+},
+"mweather.s0": {
+"drift": false,
+"shift": -0.15161383423911934,
+"dataset": "monash_weather"
+},
+"mweather.s10": {
+"drift": false,
+"shift": 0.13398784684075818,
+"dataset": "monash_weather"
+},
+"mweather.s20": {
+"drift": false,
+"shift": -0.024272511125435183,
+"dataset": "monash_weather"
+},
+"mweather.s3": {
+"drift": false,
+"shift": -0.1861891144188676,
+"dataset": "monash_weather"
+},
+"nn5.s0": {
+"drift": false,
+"shift": 0.3415695257749093,
+"dataset": "nn5_daily"
+},
+"nn5.s10": {
+"drift": false,
+"shift": -0.017353645477388453,
+"dataset": "nn5_daily"
+},
+"nn5.s20": {
+"drift": false,
+"shift": 0.0231110907857945,
+"dataset": "nn5_daily"
+},
+"nn5.s5": {
+"drift": false,
+"shift": -0.38658863431716806,
+"dataset": "nn5_daily"
+},
+"solar.c28": {
+"drift": false,
+"shift": -0.11444939870422739,
+"dataset": "solar"
+},
+"solar.c40": {
+"drift": false,
+"shift": 0.06957283473764385,
+"dataset": "solar"
+},
+"solar.c5": {
+"drift": false,
+"shift": 0.012793802775564548,
+"dataset": "solar"
+},
+"solar.c73": {
+"drift": false,
+"shift": 0.00868662754235,
+"dataset": "solar"
+},
+"traffic.c225": {
+"drift": false,
+"shift": 0.1688316645446455,
+"dataset": "traffic"
+},
+"traffic.c406": {
+"drift": false,
+"shift": 0.2333957287176492,
+"dataset": "traffic"
+},
+"traffic.c413": {
+"drift": false,
+"shift": 0.13017891342555654,
+"dataset": "traffic"
+},
+"traffic.c617": {
+"drift": false,
+"shift": 0.23367188855154464,
+"dataset": "traffic"
+},
+"traffic.c632": {
+"drift": false,
+"shift": 0.23168207831574877,
+"dataset": "traffic"
+},
+"traffic.c701": {
+"drift": false,
+"shift": 0.19150983348749917,
+"dataset": "traffic"
+}
+}

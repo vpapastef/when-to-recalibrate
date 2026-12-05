@@ -1,0 +1,13 @@
+# Reanalysis: reproduces every table from the cached *.json and data_release/.
+# Verified on CPython 3.10.2.
+numpy==1.24.3
+scipy==1.15.3
+scikit-learn==1.7.2
+pandas==2.3.3
+
+# Re-running the forecasters from scratch additionally needs the following.
+# These regenerate the *.json; they are not required to reproduce the tables.
+# torch==2.2.2
+# lightgbm==4.6.0
+# chronos-forecasting
+# timesfm
